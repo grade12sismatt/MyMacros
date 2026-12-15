@@ -1,4 +1,23 @@
-plugins { id 'com.android.application' version '8.7.3' }
-android { namespace 'com.mymacros.tracker'; compileSdk 35
- defaultConfig { applicationId 'com.mymacros.tracker'; minSdk 26; targetSdk 34; versionCode 1; versionName '1.0' }
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+android {
+    namespace 'com.mymacros.tracker'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.mymacros.tracker'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    sourceSets {
+        main {
+            manifest.srcFile 'AndroidManifest.xml'
+            java.srcDirs = ['.']
+        }
+    }
 }
